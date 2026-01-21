@@ -1,0 +1,7 @@
+{
+  "name": "Museums Explorer",
+  "description": "An elegant, multi-lingual exploration of the world's most prestigious museums and their masterpieces, featuring AI-powered image editing.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
